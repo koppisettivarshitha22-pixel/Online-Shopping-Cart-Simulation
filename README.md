@@ -16,11 +16,13 @@ To simulate an online shopping cart where users can view products, add items to 
 ## Technologies Used
 - Java
 - Object-Oriented Programming
+- GitHub
 
 ## Team Members
 1. K.K. Sri Varshitha
 2. K. Ananya
 3. CH.N.N Harsha Vardhan
+4. V. Jhansi
 
 ## Project Status
 Under Development.
